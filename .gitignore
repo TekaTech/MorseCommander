@@ -27,3 +27,8 @@ android/capacitor-cordova-android-plugins/
 .DS_Store
 Thumbs.db
 *.log
+
+# test artifacts
+src/test/*.png
+src/test/report-*.json
+src/test/*-report.json

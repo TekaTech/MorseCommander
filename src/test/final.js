@@ -1,6 +1,6 @@
 const { chromium } = require('playwright-core');
 const sleep = ms => new Promise(r => setTimeout(r, ms));
-const URL = 'http://127.0.0.1:8123/index.html';
+const URL = process.argv[2] || 'http://127.0.0.1:8123/index.html';
 
 const rows = [];
 const add = (n, p, d) => rows.push({ n, pass: !!p, d });
@@ -114,10 +114,16 @@ const add = (n, p, d) => rows.push({ n, pass: !!p, d });
     });
     add('hint button disables after 2 uses', hintBtnDisabled === true, 'disabled=' + hintBtnDisabled);
 
+    // Both hints are spent now, so re-enter the same mission with a fresh budget
+    // before exercising the decode path (the hint prefix is what makes it readable).
+    await seedAndGo(1, 0);
+
     const dA = await decodeCurrent(true);
     add('field solves at the last displayed symbol', dA.ok, (dA.r ? dA.r.syms.join(' ') : '?') + '  (' + (dA.r ? dA.r.syms.length : 0) + ' symbols)');
     const good = dA.lat.filter(v => v > 0);
-    add('per-key UI latency is low', good.length >= 2 && good.every(v => v < 150), 'samples ' + dA.lat.join('/') + 'ms');
+    // sample 0 pays the one-time audio/first-paint cost; judge the warmed keys only
+    const warm = good.slice(1);
+    add('per-key UI latency is low', warm.length >= 1 && warm.every(v => v < 60), 'samples ' + dA.lat.join('/') + 'ms (first = cold start)');
     add('note: hint prefix does not corrupt the code', dA.ok, '');
 
     // timer
