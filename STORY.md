@@ -84,4 +84,6 @@ And for the first time in six sessions, the needle stays where it is.
 
 *Morse Commander is a game about a radio room that may or may not be haunted. It is also a game about a key, a chart and a clock. The ghost is optional. The dots are not.*
 
+*A personal, learning project — free to play and to read, not for commercial use.*
+
 [Back to the game](README.md) · [Play in browser](https://tekatech.github.io/MorseCommander/)

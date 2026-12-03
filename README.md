@@ -8,6 +8,8 @@ Play in your browser · Install on Android · Decode 60 missions across 6 sessio
 
 [**▶ Play in browser**](https://tekatech.github.io/MorseCommander/) · [**⬇ Download APK**](../../releases/latest) · [**Read the story**](STORY.md)
 
+> **Personal & learning project.** Published so people can play it and learn from the code — not for commercial use. No selling, no bundling into paid products, no ads or paywalls. See [LICENSE](LICENSE) if you want to do something commercial.
+
 ---
 
 ## It is 02:14, and the ghost frequency is awake
@@ -122,6 +124,6 @@ assets/               README art and screenshots
 
 ## Licence
 
-MIT — see [LICENSE](LICENSE). Take the code, the chart, the ghost frequency; just keep the copyright line.
+**Personal & learning use only — not for commercial use.** Read the code, run it, fork it for your own study or coursework, share it with friends; just keep the copyright line. Selling it, shipping it inside a paid product, or monetising it with ads or paywalls is not permitted. Full terms in [LICENSE](LICENSE); for anything commercial, open an issue and ask first.
 
 *Built for the people who still think a short beep and a long beep can mean something.*

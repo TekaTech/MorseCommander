@@ -1,21 +1,39 @@
-MIT License
-
+Morse Commander — Personal & Learning Licence
 Copyright (c) 2026 TekaTech
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+This project is published as a personal, educational work. It is shared so that
+other people can look at it, learn from it, play it, and take it apart - not so
+that anyone can sell it.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+PERMITTED (personal, learning and non-commercial use)
+- Play the game, in the browser or as an installed APK.
+- Read, study, copy and modify the source for your own learning, coursework,
+  teaching, hobby projects, portfolios, write-ups and non-commercial research.
+- Share unmodified copies with other people for those purposes, with this
+  licence and copyright notice kept intact.
+- Publish screenshots, clips or write-ups of the game with attribution.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+NOT PERMITTED (commercial use)
+- Selling the game, or any modified version of it, in any form.
+- Bundling it into a paid product, paid app store listing, paid course, or
+  commercial service.
+- Monetising it directly or indirectly: ads, in-app purchases, subscriptions,
+  paid downloads, paywalls, or use as marketing for a commercial offering.
+- Using the name, banner art or interface to imply endorsement by, or
+  affiliation with, any commercial entity, navy, museum or rights holder.
+
+For any commercial use, ask first: open an issue on this repository and
+describe what you want to do. Permission is not granted by default.
+
+NO WARRANTY
+The software is provided "as is", without warranty of any kind. The author is
+not liable for any claim, damage or other liability arising from its use. It is
+a game about a fictional 1942 radio room; nothing here is historical advice,
+and it is not affiliated with any real navy or archive.
+
+THIRD-PARTY COMPONENTS
+The build wraps Capacitor (MIT), React (MIT) and framer-motion (MIT), and reuses
+an upstream HTML shell. Those parts keep their own licences, which are
+permissive; this licence adds the non-commercial restriction on top for the
+project as published here. If you need a commercially usable version of those
+libraries, obtain them from their own projects under their own terms.
