@@ -1,0 +1,29 @@
+# dependencies & build output
+node_modules/
+src/node_modules/
+src/app.out.js
+src/app.min.js
+
+# generated / local only
+www/
+dist/
+README.txt
+
+# android build artifacts & signing material
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/keystore.properties
+android/keystore/
+android/app/src/main/assets/public/
+android/app/src/main/assets/capacitor.config.json
+android/app/src/main/assets/capacitor.plugins.json
+android/capacitor-cordova-android-plugins/
+*.jks
+*.keystore
+
+# os noise
+.DS_Store
+Thumbs.db
+*.log

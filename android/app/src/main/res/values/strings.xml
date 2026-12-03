@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Morse Commander</string>
+    <string name="title_activity_main">Morse Commander</string>
+    <string name="package_name">com.tekatech.morsecommander</string>
+    <string name="custom_url_scheme">com.tekatech.morsecommander</string>
+</resources>

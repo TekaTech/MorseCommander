@@ -1,0 +1,148 @@
+[
+ {
+  "n": "boots into mission 1",
+  "pass": true,
+  "d": 1
+ },
+ {
+  "n": "cadet level pre-fills count + direction",
+  "pass": true,
+  "d": [
+   "Count ✓ 1",
+   "📍 Square ???",
+   "Direction ✓"
+  ]
+ },
+ {
+  "n": "LAUNCH blocked before decode",
+  "pass": true,
+  "d": "Sam: Decode all blanks first — then confirm + LAUNCH! • 🌊 Swell rolling in…"
+ },
+ {
+  "n": "confirm blocked before decode",
+  "pass": true,
+  "d": "Sam: Decode LOCATION first, then tap its chip. • 🌊 Swell rolling in…"
+ },
+ {
+  "n": "hint works while blank, costs 5",
+  "pass": true,
+  "d": "💡 Hint (2) -> 💡 Hint (1), score 0 -> 0"
+ },
+ {
+  "n": "second hint spends the last charge",
+  "pass": true,
+  "d": "💡 Hint (1) -> 💡 Hint none, score 0"
+ },
+ {
+  "n": "hint button disables after 2 uses",
+  "pass": true,
+  "d": "disabled=true"
+ },
+ {
+  "n": "field solves at the last displayed symbol",
+  "pass": true,
+  "d": "?  (0 symbols)"
+ },
+ {
+  "n": "per-key UI latency is low",
+  "pass": false,
+  "d": "samples 176/8/19ms"
+ },
+ {
+  "n": "note: hint prefix does not corrupt the code",
+  "pass": true,
+  "d": ""
+ },
+ {
+  "n": "clock runs while decoding",
+  "pass": true,
+  "d": "25 -> 23s"
+ },
+ {
+  "n": "chip locks to the square",
+  "pass": true,
+  "d": [
+   "Count ✓ 1",
+   "✓ F-14",
+   "Direction ✓"
+  ]
+ },
+ {
+  "n": "clock freezes once confirmed (documented behaviour)",
+  "pass": true,
+  "d": "Count ✓ 1 | ✓ F-14 | Direction ✓"
+ },
+ {
+  "n": "hit resolves mid-flight",
+  "pass": true,
+  "d": "Sam: 💥 DIRECT HIT! • 💥 Distant battle NW..."
+ },
+ {
+  "n": "hit pays +50",
+  "pass": true,
+  "d": "0 -> 50"
+ },
+ {
+  "n": "a clean hit never shows a drip",
+  "pass": true,
+  "d": ""
+ },
+ {
+  "n": "advances to mission 2",
+  "pass": true,
+  "d": 2
+ },
+ {
+  "n": "senior mission 1 decoded all 3 fields",
+  "pass": true,
+  "d": [
+   "Count ✓ 3",
+   "📍 M-2 • CONFIRM 14s",
+   "Direction ✓"
+  ]
+ },
+ {
+  "n": "decoy \"🦜 Parrot +5\" pays exactly +5 once",
+  "pass": true,
+  "d": "0 -> 5 -> 5"
+ },
+ {
+  "n": "window is armed once the square is decoded",
+  "pass": true,
+  "d": "Count ✓ 2 | 📍 W-17 • CONFIRM 15s | Direction ???"
+ },
+ {
+  "n": "running out of time flips to signal lost",
+  "pass": true,
+  "d": "Sam: Signal lost! The ships slipped away. Tap the 📍 chip for new coordinates. • 🐋 Whale spotted!"
+ },
+ {
+  "n": "LAUNCH is locked while the signal is lost",
+  "pass": true,
+  "d": ""
+ },
+ {
+  "n": "lost tap hands back a new square at -5",
+  "pass": true,
+  "d": "55 -> 50, Sam: Updated coordinates in! Decode the new LOCATION — fresh clock when you do. • 🐋 Whale spotted!"
+ },
+ {
+  "n": "lost tap refreshes the hint budget",
+  "pass": true,
+  "d": "💡 Hint (2)"
+ },
+ {
+  "n": "reload keeps the save",
+  "pass": true
+ },
+ {
+  "n": "reload restores mission + score",
+  "pass": true,
+  "d": "2/50 -> 2/50"
+ },
+ {
+  "n": "no unexpected runtime errors",
+  "pass": true,
+  "d": []
+ }
+]
